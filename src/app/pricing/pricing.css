@@ -1,0 +1,24 @@
+.pricing {
+  background-color: var(--boxxy-light);
+}
+
+.price {
+  font-size: 1.25rem;
+}
+
+.price .amount {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.price .period {
+  color: #6c757d;
+}
+
+.hover-card {
+  transition: transform 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-10px);
+}

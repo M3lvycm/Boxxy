@@ -1,0 +1,11 @@
+.cta {
+  background: linear-gradient(45deg, var(--boxxy-dark), var(--boxxy-primary));
+}
+
+.btn-light {
+  transition: transform 0.3s ease;
+}
+
+.btn-light:hover {
+  transform: scale(1.05);
+}

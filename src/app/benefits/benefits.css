@@ -1,0 +1,17 @@
+.benefits {
+  background-color: #ffffff;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits-list li {
+  font-size: 1.1rem;
+  color: var(--boxxy-dark);
+}
+
+.benefits-list i {
+  font-size: 1.25rem;
+}

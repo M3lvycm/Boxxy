@@ -1,1 +1,40 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --boxxy-primary: #0d6efd;
+  --boxxy-dark: #212529;
+  --boxxy-light: #f8f9fa;
+  --dark-card-bg: #2d3238;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: var(--boxxy-dark);
+  color: var(--boxxy-light);
+}
+
+/* Section Spacing */
+.py-6 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.py-7 {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+/* Section Transitions */
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}

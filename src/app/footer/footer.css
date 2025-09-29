@@ -1,0 +1,25 @@
+.footer {
+  background-color: var(--boxxy-dark);
+}
+
+.footer a {
+  color: var(--boxxy-light);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: var(--boxxy-primary);
+}
+
+.footer ul li {
+  margin-bottom: 0.5rem;
+}
+
+.social-links a {
+  font-size: 1.5rem;
+}
+
+.social-links a:hover {
+  color: var(--boxxy-primary);
+}

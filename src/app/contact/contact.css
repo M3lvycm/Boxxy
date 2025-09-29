@@ -1,0 +1,38 @@
+.contact {
+  background-color: var(--boxxy-light);
+  transition: background-color 0.3s ease;
+}
+
+.contact.dark {
+  background-color: var(--boxxy-dark);
+}
+
+.contact.dark h2,
+.contact.dark .lead {
+  color: var(--boxxy-light);
+}
+
+.contact.dark .card {
+  background-color: var(--dark-card-bg);
+  color: var(--boxxy-light);
+}
+
+.contact.dark .card a {
+  color: var(--boxxy-light);
+}
+
+.card {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card a {
+  color: var(--boxxy-dark);
+}
+
+.card a:hover {
+  color: var(--boxxy-primary);
+}

@@ -1,0 +1,30 @@
+<section id="precios" class="pricing py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold">Planes que se adaptan a ti</h2>
+      <p class="lead text-muted">Elige el plan que mejor se ajuste a tus necesidades</p>
+    </div>
+    
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let plan of plans">
+        <div class="card h-100 border-0 shadow-sm text-center hover-card">
+          <div class="card-body p-5">
+            <h3 class="fw-bold mb-3">{{plan.name}}</h3>
+            <div class="price mb-4">
+              <span class="currency">$</span>
+              <span class="amount">{{plan.price}}</span>
+              <span class="period">/mes</span>
+            </div>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-3" *ngFor="let feature of plan.features">
+                <i class="bi bi-check text-primary me-2"></i>
+                {{feature}}
+              </li>
+            </ul>
+            <button class="btn btn-primary w-100">Comenzar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

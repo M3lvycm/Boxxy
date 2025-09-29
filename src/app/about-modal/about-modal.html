@@ -1,0 +1,41 @@
+<div class="modal-overlay" [class.show]="isOpen" (click)="close()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <button class="close-button" (click)="close()">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      
+      <div class="modal-body">
+        <h2 class="display-6 fw-bold mb-4">Sobre Nosotros</h2>
+        
+        <p class="lead mb-4">
+          Boxxy nació de la necesidad de simplificar la gestión de inventarios para empresas modernas.
+        </p>
+  
+        <h3 class="h5 mb-3">Nuestra Misión</h3>
+        <p class="mb-4">
+          Transformar la manera en que las empresas manejan sus inventarios, haciendo el proceso más 
+          eficiente, colaborativo y accesible para todos.
+        </p>
+  
+        <h3 class="h5 mb-3">Nuestros Valores</h3>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-primary me-2"></i>
+            Innovación continua
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-primary me-2"></i>
+            Colaboración efectiva
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-primary me-2"></i>
+            Simplicidad en el diseño
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-primary me-2"></i>
+            Satisfacción del cliente
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
